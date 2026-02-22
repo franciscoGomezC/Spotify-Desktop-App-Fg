@@ -1,0 +1,24 @@
+{
+  "name": "spotify-desktop-app",
+  "version": "1.0.0",
+  "description": "practica",
+  "homepage": "https://github.com/fcogomezcal/Spotify-Desktop-App-Git#readme",
+  "bugs": {
+    "url": "https://github.com/fcogomezcal/Spotify-Desktop-App-Git/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fcogomezcal/Spotify-Desktop-App-Git.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^40.6.0"
+  }
+}
